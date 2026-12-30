@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Models\Contact;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Log;
 use App\Mail\ContactNotification;
 
 class ContactController extends Controller
@@ -12,7 +13,7 @@ class ContactController extends Controller
     // Store Contact Form Data
     public function store(Request $request)
     {
-        $request->validate([
+        $data = $request->validate([
             'name'     => 'required|string|max:100',
             'email'    => 'required|email|max:150',
             'country'  => 'required|string|max:100',
@@ -23,10 +24,14 @@ class ContactController extends Controller
             'message'  => 'required|string',
         ]);
 
-        $contact = Contact::create($request->all());
+        $contact = Contact::create($data);
 
-        // send notification to admin
-        Mail::to('info@futuredigitalit.com')->send(new ContactNotification($contact));
+        // send notification to admin (the message is already saved, so a mail problem must not break the form)
+        try {
+            Mail::to(config('mail.from.address', 'info@openworldit.com'))->send(new ContactNotification($contact));
+        } catch (\Throwable $e) {
+            Log::error('Contact notification email failed: ' . $e->getMessage());
+        }
 
         return back()->with('success', '✅ Thank you! Your message has been received. Our team will contact you soon.');
     }

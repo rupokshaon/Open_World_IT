@@ -1,21 +1,21 @@
 @extends('layouts.app')
 
-@section('title', 'Pricing Packages - Future Digital IT')
+@section('title', 'Pricing Packages - Open World IT')
 
 @push('head')
-<meta name="description" content="Explore affordable and professional IT service packages at Future Digital IT. We offer fixed pricing for Web Development, SEO, AI Solutions, and Digital Marketing tailored for your business growth." />
-<meta name="keywords" content="Future Digital IT Pricing, Web Development Cost, SEO Packages, E-commerce Website Price, AI Software Cost, Digital Marketing Plans, Affordable IT Services" />
+<meta name="description" content="Explore affordable and professional IT service packages at Open World IT. We offer fixed pricing for Web Development, SEO, AI Solutions, and Digital Marketing tailored for your business growth." />
+<meta name="keywords" content="Open World IT Pricing, Web Development Cost, SEO Packages, E-commerce Website Price, AI Software Cost, Digital Marketing Plans, Affordable IT Services" />
 <link rel="canonical" href="{{ url('/pricing') }}" />
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="{{ url('/pricing') }}" />
-<meta property="og:title" content="Affordable IT Service Packages - Future Digital IT" />
+<meta property="og:title" content="Affordable IT Service Packages - Open World IT" />
 <meta property="og:description" content="Get the best deals on Web Development, AI Solutions, and Digital Marketing. Choose a plan that fits your vision and budget." />
 <meta property="og:image" content="{{ asset('images/logo.png') }}" />
 
 <meta property="twitter:card" content="summary_large_image" />
 <meta property="twitter:url" content="{{ url('/pricing') }}" />
-<meta property="twitter:title" content="Affordable IT Service Packages - Future Digital IT" />
+<meta property="twitter:title" content="Affordable IT Service Packages - Open World IT" />
 <meta property="twitter:description" content="Professional IT solutions starting from budget-friendly prices. Explore our 12+ service packages today." />
 <meta property="twitter:image" content="{{ asset('images/logo.png') }}" />
 
@@ -24,10 +24,10 @@
   "@context": "https://schema.org/",
   "@type": "Product",
   "name": "IT & Digital Marketing Services",
-  "description": "Professional web development, SEO, and AI services by Future Digital IT.",
+  "description": "Professional web development, SEO, and AI services by Open World IT.",
   "brand": {
     "@type": "Brand",
-    "name": "Future Digital IT"
+    "name": "Open World IT"
   },
   "offers": {
     "@type": "AggregateOffer",

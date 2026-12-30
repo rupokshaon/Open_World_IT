@@ -19,7 +19,7 @@ Route::get('/robots.txt', [RobotsController::class, 'index']);
 
 
 // 🔹 Basic Pages
-Route::view('/', 'home');
+// Home page ('/') is defined further down so it can load the latest blogs.
 Route::view('/about', 'about');
 Route::view('/privacy', 'privacy');
 Route::view('/technology', 'technology');
@@ -79,7 +79,8 @@ Route::post('/appointment/store', [AppointmentController::class, 'store'])->name
 Route::get('/blogs', [BlogController::class, 'index'])->name('blogs.index');
 Route::get('/blogs/{slug}', [BlogController::class, 'show'])->name('blogs.show');
 Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () {
-    Route::resource('blogs', AdminBlogController::class);
+    Route::post('blogs/upload-image', [AdminBlogController::class, 'uploadImage'])->name('blogs.upload-image');
+    Route::resource('blogs', AdminBlogController::class)->except('show');
 });
 
 // Home route to show latest 3 blogs

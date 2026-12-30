@@ -11,7 +11,7 @@
 
     <div class="container-fluid text-center position-relative hero-content px-0" style="z-index: 2;">
         <h1 class="display-4 fw-bold">Privacy Policy</h1>
-        <p class="lead">Your privacy matters at Future Digital IT</p>
+        <p class="lead">Your privacy matters at Open World IT</p>
     </div>
 </section>
 
@@ -47,34 +47,34 @@
 </style>
 
 <div class="container privacy-section">
-    <h2>Privacy Policy for Future Digital IT</h2>
-    <p>At <b>Future Digital IT</b>, accessible from <b>futuredigitalit.com</b>, one of our main priorities is the privacy of our visitors. 
-    This Privacy Policy document describes the types of information that are collected and recorded by Future Digital IT and how we use it. 
+    <h2>Privacy Policy for Open World IT</h2>
+    <p>At <b>Open World IT</b>, accessible from <b>openworldit.com</b>, one of our main priorities is the privacy of our visitors. 
+    This Privacy Policy document describes the types of information that are collected and recorded by Open World IT and how we use it. 
     If you have additional questions or require more information about our Privacy Policy, feel free to contact us.</p>
 
     <h2>Log Files</h2>
-    <p>Future Digital IT follows a standard procedure of using log files. These files log visitors when they visit websites. 
+    <p>Open World IT follows a standard procedure of using log files. These files log visitors when they visit websites. 
     All hosting companies do this as part of hosting services’ analytics. The information collected by log files include Internet Protocol (IP) addresses, browser type, 
     Internet Service Provider (ISP), date and time stamp, referring/exit pages, and possibly the number of clicks. 
     These are not linked to any information that is personally identifiable and are used for analyzing trends, administering the site, and tracking user movement.</p>
 
     <h2>Cookies and Web Beacons</h2>
-    <p>Like most websites, Future Digital IT uses cookies to store information including visitors’ preferences and the pages on the website visited. 
+    <p>Like most websites, Open World IT uses cookies to store information including visitors’ preferences and the pages on the website visited. 
     This information is used to optimize the user experience by customizing our web page content based on visitors’ browser type and/or other information.</p>
 
     <h2>Third Party Privacy Policies</h2>
-    <p>Future Digital IT’s Privacy Policy does not apply to other advertisers or websites. 
+    <p>Open World IT’s Privacy Policy does not apply to other advertisers or websites. 
     We recommend you review the respective Privacy Policies of third-party ad servers for more detailed information. 
     You can choose to disable cookies through your browser settings. To learn more about managing cookies, 
     visit your browser’s official website.</p>
 
     <h2>Children’s Information</h2>
     <p>Protecting children while using the internet is part of our priority. 
-    Future Digital IT does not knowingly collect any Personal Identifiable Information from children under the age of 13. 
+    Open World IT does not knowingly collect any Personal Identifiable Information from children under the age of 13. 
     If you believe your child has provided this information, we strongly encourage you to contact us immediately, and we will promptly remove such data from our records.</p>
 
     <h2>Online Privacy Policy Only</h2>
-    <p>This Privacy Policy applies only to our online activities and is valid for visitors to our website regarding information shared and/or collected on Future Digital IT. 
+    <p>This Privacy Policy applies only to our online activities and is valid for visitors to our website regarding information shared and/or collected on Open World IT. 
     This policy is not applicable to information collected offline or through channels other than this website.</p>
 
     <h2>Consent</h2>

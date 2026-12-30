@@ -1,25 +1,25 @@
 {{-- resources/views/services/software-dev.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Software Development Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT delivers reliable, scalable, and custom software development services including enterprise solutions, SaaS platforms, API integrations, and ongoing software support to empower your business.')
-@section('meta_keywords', 'Software Development Services, Custom Software, Enterprise Software, SaaS Development, API Integration, Software Maintenance, Business Software Solutions, Future Digital IT')
+@section('title', 'Software Development Services - Open World IT')
+@section('meta_description', 'Open World IT delivers reliable, scalable, and custom software development services including enterprise solutions, SaaS platforms, API integrations, and ongoing software support to empower your business.')
+@section('meta_keywords', 'Software Development Services, Custom Software, Enterprise Software, SaaS Development, API Integration, Software Maintenance, Business Software Solutions, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/software-dev" />
+<link rel="canonical" href="https://openworldit.com/services/software-dev" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Software Development Services - Future Digital IT" />
-<meta property="og:description" content="Get custom and enterprise-grade software solutions with Future Digital IT. We specialize in SaaS, API integration, and long-term software maintenance." />
+<meta property="og:title" content="Software Development Services - Open World IT" />
+<meta property="og:description" content="Get custom and enterprise-grade software solutions with Open World IT. We specialize in SaaS, API integration, and long-term software maintenance." />
 <meta property="og:image" content="{{ asset('images/services/software.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/software-dev" />
+<meta property="og:url" content="https://openworldit.com/services/software-dev" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Software Development Services - Future Digital IT" />
-<meta name="twitter:description" content="Future Digital IT provides scalable software development services — custom apps, enterprise solutions, SaaS, and API integrations." />
+<meta name="twitter:title" content="Software Development Services - Open World IT" />
+<meta name="twitter:description" content="Open World IT provides scalable software development services — custom apps, enterprise solutions, SaaS, and API integrations." />
 <meta name="twitter:image" content="{{ asset('images/services/software.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "Software Development Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT offers custom software development, enterprise solutions, SaaS application development, API integrations, and long-term software support.",
+  "description": "Open World IT offers custom software development, enterprise solutions, SaaS application development, API integrations, and long-term software support.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/software-dev",
+    "url": "https://openworldit.com/services/software-dev",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {
@@ -65,7 +65,7 @@
           Software Development Services
         </h1>
         <p class="lead text-muted mb-4">
-          At <b>Future Digital IT</b>, we craft <span class="highlight">scalable, secure, and future-ready</span> 
+          At <b>Open World IT</b>, we craft <span class="highlight">scalable, secure, and future-ready</span> 
           software solutions tailored to your business. From startups to enterprises, 
           our experts transform your vision into powerful digital products.
         </p>

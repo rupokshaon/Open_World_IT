@@ -1,24 +1,24 @@
 {{-- resources/views/services/backend-dev.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Backend Development Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT offers secure and scalable backend development services including API integration, database management, and custom server-side solutions for your business applications.')
+@section('title', 'Backend Development Services - Open World IT')
+@section('meta_description', 'Open World IT offers secure and scalable backend development services including API integration, database management, and custom server-side solutions for your business applications.')
 @section('meta_keywords', 'Backend Development, API Integration, Database Management, Laravel Backend, PHP Backend, Node.js Backend, Secure Web Applications, Server-Side Development, Scalable Backend Systems')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/backend-dev" />
+<link rel="canonical" href="https://openworldit.com/services/backend-dev" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Backend Development Services - Future Digital IT" />
-<meta property="og:description" content="Build secure, scalable, and high-performance backend systems with Future Digital IT. Expert in APIs, databases, Laravel, PHP, and Node.js." />
+<meta property="og:title" content="Backend Development Services - Open World IT" />
+<meta property="og:description" content="Build secure, scalable, and high-performance backend systems with Open World IT. Expert in APIs, databases, Laravel, PHP, and Node.js." />
 <meta property="og:image" content="{{ asset('images/services/backend.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/backend-dev" />
+<meta property="og:url" content="https://openworldit.com/services/backend-dev" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Backend Development Services - Future Digital IT" />
+<meta name="twitter:title" content="Backend Development Services - Open World IT" />
 <meta name="twitter:description" content="Professional backend development services including API integration, database solutions, and scalable server-side architecture." />
 <meta name="twitter:image" content="{{ asset('images/services/backend.png') }}" />
 
@@ -30,15 +30,15 @@
   "serviceType": "Backend Development",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides backend development services including API integration, secure server-side coding, and scalable database-driven applications.",
+  "description": "Open World IT provides backend development services including API integration, secure server-side coding, and scalable database-driven applications.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/backend-dev",
+    "url": "https://openworldit.com/services/backend-dev",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {

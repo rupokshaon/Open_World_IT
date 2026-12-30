@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Models\Appointment;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Log;
 use App\Mail\AppointmentNotification;
 
 class AppointmentController extends Controller
@@ -22,8 +23,12 @@ class AppointmentController extends Controller
         // ✅ Save to DB
         $appointment = Appointment::create($request->only(['appointment_time', 'name', 'email', 'notes']));
 
-        // ✅ Send mail to admin
-        Mail::to('info@futuredigitalit.com')->send(new AppointmentNotification($appointment));
+        // ✅ Send mail to admin (the appointment is already saved, so a mail problem must not break the form)
+        try {
+            Mail::to(config('mail.from.address', 'info@openworldit.com'))->send(new AppointmentNotification($appointment));
+        } catch (\Throwable $e) {
+            Log::error('Appointment notification email failed: ' . $e->getMessage());
+        }
 
         return back()->with('success', '✅ Your appointment has been scheduled successfully.Our team will contact you soon.');
     }

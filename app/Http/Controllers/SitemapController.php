@@ -16,8 +16,7 @@ class SitemapController extends Controller
         $staticPages = [
             '',
             'about',
-            'services',
-            'portfolio',
+            'pricing',
             'events',
             'technology',
             'privacy',
@@ -46,7 +45,7 @@ class SitemapController extends Controller
             'video-edit',
             'web-design',
             'web-dev',
-            'wordpress',
+            'worepress', // matches the route in routes/web.php
         ];
 
         foreach ($servicePages as $service) {
@@ -58,7 +57,7 @@ class SitemapController extends Controller
         }
 
         // 🔹 Dynamic Blogs (from database)
-        $blogs = Blog::all();
+        $blogs = Blog::select('slug', 'updated_at')->latest('updated_at')->get();
         foreach ($blogs as $blog) {
             $urls[] = [
                 'loc' => URL::to("blogs/{$blog->slug}"),

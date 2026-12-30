@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Appointments - Future Digital IT')
+@section('title', 'Appointments - Open World IT')
 
 @section('content')
 <div class="container">

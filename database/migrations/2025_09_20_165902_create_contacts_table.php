@@ -20,8 +20,8 @@ public function up()
         $table->string('country');
         $table->string('state')->nullable();
         $table->string('city')->nullable();
-        $table->string('phone');
-        $table->string('found_us')->nullable();
+        $table->string('phone')->nullable();
+        $table->string('find_us')->nullable();
         $table->text('message');
         $table->timestamps();
     });

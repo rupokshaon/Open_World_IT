@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Admin Dashboard - Future Digital IT')
+@section('title', 'Admin Dashboard - Open World IT')
 
 @section('content')
 <div class="container py-5">

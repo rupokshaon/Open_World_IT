@@ -1,21 +1,21 @@
 @extends('layouts.app')
 
-@section('title', 'Technology - Future Digital IT | Latest Tools & Innovations')
+@section('title', 'Technology - Open World IT | Latest Tools & Innovations')
 
 @push('head')
-<meta name="description" content="Explore the latest technology stack used by Future Digital IT including Laravel, React, AI, SEO tools, and cloud infrastructure to deliver innovative digital solutions." />
-<meta name="keywords" content="Technology, Future Digital IT, Laravel, React, AI Development, Cloud, SEO Tools, Web Development Stack, Digital Innovation" />
-<link rel="canonical" href="https://futuredigitalit.com/technology" />
-@endpush
+<meta name="description" content="Explore the latest technology stack used by Open World IT including Laravel, React, AI, SEO tools, and cloud infrastructure to deliver innovative digital solutions." />
+<meta name="keywords" content="Technology, Open World IT, Laravel, React, AI Development, Cloud, SEO Tools, Web Development Stack, Digital Innovation" />
+<link rel="canonical" href="https://openworldit.com/technology" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Technology - Future Digital IT",
-  "description": "Explore the latest technology stack used by Future Digital IT including Laravel, React, AI, SEO tools, and cloud infrastructure.",
-  "url": "https://futuredigitalit.com/technology"
+  "name": "Technology - Open World IT",
+  "description": "Explore the latest technology stack used by Open World IT including Laravel, React, AI, SEO tools, and cloud infrastructure.",
+  "url": "https://openworldit.com/technology"
 }
 </script>
+@endpush
 @section('content')
 
 
@@ -38,7 +38,7 @@
   <div class="container text-center">
     <!-- Title -->
     <h2 class="fw-bold mb-3 section-title">
-      Future Digital IT <span class="highlight">– Powered by Innovation</span>
+      Open World IT <span class="highlight">– Powered by Innovation</span>
     </h2>
 
     <!-- Divider -->
@@ -46,7 +46,7 @@
 
     <!-- Description -->
     <p class="lead text-muted mx-auto" style="max-width: 850px;">
-      At <b>Future Digital IT</b>, we harness <span class="text-primary">cutting-edge technologies</span> 
+      At <b>Open World IT</b>, we harness <span class="text-primary">cutting-edge technologies</span> 
       to craft <b>scalable</b>, <b>efficient</b>, and <b>secure</b> solutions. 
       From <span class="text-dark">IT Consulting</span> and 
       <span class="text-dark">Full-Stack Development</span> to 
@@ -91,7 +91,7 @@ p.lead {
           From Vision To Reality: <span class="text-info">Our Technology Stack</span> Powers Your Growth
         </h2>
         <p class="mb-3">
-          At <b>Future Digital IT</b>, technology is the backbone of our solutions. 
+          At <b>Open World IT</b>, technology is the backbone of our solutions. 
           We leverage cutting-edge frameworks and tools to craft scalable, secure, and high-performing applications 
           that bring your vision to life.
         </p>
@@ -119,7 +119,7 @@ p.lead {
       <!-- Right Image -->
       <div class="col-lg-5 text-center">
         <img src="{{ asset('images/technologymiddle.png') }}" 
-             alt="Future Digital IT Technology" 
+             alt="Open World IT Technology" 
              class="img-fluid rounded shadow-lg">
       </div>
 
@@ -189,7 +189,7 @@ h2 span {
   <div class="container text-center">
     <h2 class="fw-bold mb-3">Architectures: Building A Strong Foundation</h2>
     <p>
-      At <b>Future Digital IT</b>, we design scalable and modern architectures tailored to your needs.
+      At <b>Open World IT</b>, we design scalable and modern architectures tailored to your needs.
       From <b>Microservices</b> to <b>Event-Driven Systems</b>, our expertise ensures performance,
       flexibility, and long-term digital success.
     </p>
@@ -289,7 +289,7 @@ h2 span {
 
 @endsection
 
-<!-- 🔹 CSS -->
+@push('head')
 <style>
 .hero h1, .hero p {
   text-shadow: 0 2px 6px rgba(0,0,0,0.6);
@@ -384,3 +384,4 @@ html, body {
     align-items: center;
 }
 </style>
+@endpush

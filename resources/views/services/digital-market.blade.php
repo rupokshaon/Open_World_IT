@@ -1,24 +1,24 @@
 {{-- resources/views/services/digital-market.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Digital Marketing Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT offers professional digital marketing services including SEO, PPC ads, social media marketing, email campaigns, and branding strategies to grow your business online.')
+@section('title', 'Digital Marketing Services - Open World IT')
+@section('meta_description', 'Open World IT offers professional digital marketing services including SEO, PPC ads, social media marketing, email campaigns, and branding strategies to grow your business online.')
 @section('meta_keywords', 'Digital Marketing, SEO Services, PPC Advertising, Social Media Marketing, Email Campaigns, Content Marketing, Branding, Online Advertising, Marketing Agency, Business Growth')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/digital-market" />
+<link rel="canonical" href="https://openworldit.com/services/digital-market" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Digital Marketing Services - Future Digital IT" />
-<meta property="og:description" content="Boost your online presence with Future Digital IT's digital marketing services — SEO, PPC, social media, and content strategies for maximum growth." />
+<meta property="og:title" content="Digital Marketing Services - Open World IT" />
+<meta property="og:description" content="Boost your online presence with Open World IT's digital marketing services — SEO, PPC, social media, and content strategies for maximum growth." />
 <meta property="og:image" content="{{ asset('images/services/marketing.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/digital-market" />
+<meta property="og:url" content="https://openworldit.com/services/digital-market" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Digital Marketing Services - Future Digital IT" />
+<meta name="twitter:title" content="Digital Marketing Services - Open World IT" />
 <meta name="twitter:description" content="Professional digital marketing agency offering SEO, PPC ads, social media marketing, and branding solutions for business success." />
 <meta name="twitter:image" content="{{ asset('images/services/marketing.png') }}" />
 
@@ -30,15 +30,15 @@
   "serviceType": "Digital Marketing Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides digital marketing services including SEO optimization, PPC campaigns, social media management, email marketing, and branding.",
+  "description": "Open World IT provides digital marketing services including SEO optimization, PPC campaigns, social media management, email marketing, and branding.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/digital-market",
+    "url": "https://openworldit.com/services/digital-market",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {
@@ -66,7 +66,7 @@
       <div class="col-lg-6">
         <h1 class="display-5 fw-bold text-gradient">Digital Marketing Services</h1>
         <p class="lead text-muted">
-          At <b>Future Digital IT</b>, we craft <span class="highlight">result-oriented digital strategies</span>  
+          At <b>Open World IT</b>, we craft <span class="highlight">result-oriented digital strategies</span>  
           to connect your brand with the right audience. From <b>SEO</b> to  
           <b>paid ads</b>, we ensure growth that is measurable, scalable, and impactful.
         </p>

@@ -1,24 +1,24 @@
 {{-- resources/views/services/ai-software-dev.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'AI Software Development Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT provides AI software development services including chatbots, machine learning, NLP, computer vision, and automation solutions to accelerate your business growth.')
+@section('title', 'AI Software Development Services - Open World IT')
+@section('meta_description', 'Open World IT provides AI software development services including chatbots, machine learning, NLP, computer vision, and automation solutions to accelerate your business growth.')
 @section('meta_keywords', 'AI Software Development, Artificial Intelligence Solutions, Machine Learning, Predictive Analytics, NLP, Computer Vision, Business Process Automation, Chatbot Development, AI Consulting')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/ai-software-dev" />
+<link rel="canonical" href="https://openworldit.com/services/ai-software-dev" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="AI Software Development Services - Future Digital IT" />
-<meta property="og:description" content="Leverage Artificial Intelligence for automation, chatbots, NLP, and predictive analytics. Build smarter business solutions with Future Digital IT." />
+<meta property="og:title" content="AI Software Development Services - Open World IT" />
+<meta property="og:description" content="Leverage Artificial Intelligence for automation, chatbots, NLP, and predictive analytics. Build smarter business solutions with Open World IT." />
 <meta property="og:image" content="{{ asset('images/services/ai.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/ai-software-dev" />
+<meta property="og:url" content="https://openworldit.com/services/ai-software-dev" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="AI Software Development Services - Future Digital IT" />
+<meta name="twitter:title" content="AI Software Development Services - Open World IT" />
 <meta name="twitter:description" content="Custom AI solutions, chatbots, NLP, machine learning, and automation services to transform your business." />
 <meta name="twitter:image" content="{{ asset('images/services/ai.png') }}" />
 
@@ -30,15 +30,15 @@
   "serviceType": "AI Software Development",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides AI-driven solutions including chatbots, machine learning, NLP, computer vision, and automation.",
+  "description": "Open World IT provides AI-driven solutions including chatbots, machine learning, NLP, computer vision, and automation.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/ai-software-dev",
+    "url": "https://openworldit.com/services/ai-software-dev",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {

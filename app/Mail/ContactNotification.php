@@ -19,7 +19,7 @@ class ContactNotification extends Mailable
 
     public function build()
     {
-        return $this->subject('New Contact Message — Future Digital IT')
+        return $this->subject('New Contact Message — Open World IT')
                     ->markdown('emails.contact.notification')
                     ->with(['contact' => $this->contact]);
     }

@@ -9,5 +9,5 @@
 {{ $appointment->notes ?? 'N/A' }}
 
 Thanks,<br>
-❤️Future Digital IT❤️
+❤️Open World IT❤️
 @endcomponent

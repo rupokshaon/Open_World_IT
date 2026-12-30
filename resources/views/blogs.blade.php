@@ -1,22 +1,22 @@
 @extends('layouts.app')
-@section('title', 'Blogs - Future Digital IT | Web Development, SEO & AI Insights')
-@section('meta_description', 'Read expert blogs from Future Digital IT covering web development, SEO, AI, digital marketing, video editing, and branding strategies to grow your business online.')
-@section('meta_keywords', 'Future Digital IT Blogs, Web Development Blogs, SEO Tips, AI Articles, Digital Marketing Strategies, Video Editing Guides, Branding & Logo Design, Laravel, PHP, React')
+@section('title', 'Blogs - Open World IT | Web Development, SEO & AI Insights')
+@section('meta_description', 'Read expert blogs from Open World IT covering web development, SEO, AI, digital marketing, video editing, and branding strategies to grow your business online.')
+@section('meta_keywords', 'Open World IT Blogs, Web Development Blogs, SEO Tips, AI Articles, Digital Marketing Strategies, Video Editing Guides, Branding & Logo Design, Laravel, PHP, React')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/blogs" />
+<link rel="canonical" href="https://openworldit.com/blogs" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Future Digital IT Blogs | Web Development, SEO & AI Insights" />
-<meta property="og:description" content="Stay updated with Future Digital IT blogs on Full-Stack Development, SEO, AI, and Digital Marketing strategies." />
+<meta property="og:title" content="Open World IT Blogs | Web Development, SEO & AI Insights" />
+<meta property="og:description" content="Stay updated with Open World IT blogs on Full-Stack Development, SEO, AI, and Digital Marketing strategies." />
 <meta property="og:image" content="{{ asset('images/logo.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/blogs" />
+<meta property="og:url" content="https://openworldit.com/blogs" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Future Digital IT Blogs" />
+<meta name="twitter:title" content="Open World IT Blogs" />
 <meta name="twitter:description" content="Expert blogs on SEO, Web Development, Digital Marketing & AI innovations." />
 <meta name="twitter:image" content="{{ asset('images/logo.png') }}" />
 
@@ -25,15 +25,15 @@
 {
   "@context": "https://schema.org",
   "@type": "Blog",
-  "url": "https://futuredigitalit.com/blogs",
-  "name": "Future Digital IT Blogs",
-  "description": "Explore blogs on Full-Stack Development, SEO, AI, Digital Marketing, and more from Future Digital IT experts.",
+  "url": "https://openworldit.com/blogs",
+  "name": "Open World IT Blogs",
+  "description": "Explore blogs on Full-Stack Development, SEO, AI, Digital Marketing, and more from Open World IT experts.",
   "publisher": {
     "@type": "Organization",
-    "name": "Future Digital IT",
+    "name": "Open World IT",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://futuredigitalit.com/images/logo.png"
+      "url": "https://openworldit.com/images/logo.png"
     }
   }
 }
@@ -87,21 +87,27 @@
       <div class="col-md-4 col-sm-6">
         <div class="card blog-card shadow-lg h-100 border-0">
           <div class="position-relative">
-            <img src="{{ $blog->image ? asset('storage/'.$blog->image) : asset('images/blogs/default.jpg') }}"
-                 class="card-img-top"
-                 alt="{{ $blog->title }}"
-                 style="height:220px; object-fit:cover;">
+            <a href="{{ route('blogs.show', $blog->slug) }}">
+              <img src="{{ $blog->image_url }}"
+                   class="card-img-top"
+                   alt="{{ $blog->title }}"
+                   loading="lazy"
+                   style="height:220px; object-fit:cover;">
+            </a>
             <div class="badge bg-primary position-absolute top-0 start-0 m-2 px-3 py-2 shadow-sm">Blog</div>
           </div>
           <div class="card-body">
-            <h5 class="card-title fw-bold mb-2">{{ $blog->title }}</h5>
-            <p class="card-text text-muted">{{ Str::limit($blog->excerpt, 100) }}</p>
+            <h5 class="card-title fw-bold mb-2">
+              <a href="{{ route('blogs.show', $blog->slug) }}" class="text-decoration-none">{{ $blog->title }}</a>
+            </h5>
+            <p class="card-text text-muted">{{ Str::limit($blog->summary, 100) }}</p>
             <a href="{{ route('blogs.show', $blog->slug) }}" class="btn btn-sm btn-outline-primary rounded-pill">
               Read More →
             </a>
           </div>
-          <div class="card-footer bg-white border-0 text-muted small">
-            Published: {{ $blog->created_at->format('M d, Y') }}
+          <div class="card-footer bg-white border-0 text-muted small d-flex justify-content-between">
+            <span><i class="fa-regular fa-calendar me-1"></i>{{ $blog->created_at->format('M d, Y') }}</span>
+            <span><i class="fa-regular fa-clock me-1"></i>{{ $blog->reading_time }} min read</span>
           </div>
         </div>
       </div>
@@ -121,6 +127,7 @@
 
 @endsection
 
+@push('head')
 <!-- 🔹 Blog Card CSS -->
 <style>
 .blog-card {
@@ -132,7 +139,12 @@
   transform: translateY(-6px);
   box-shadow: 0 8px 25px rgba(0,0,0,0.15);
 }
-.blog-card .card-body h5 {
+.blog-card .card-body h5,
+.blog-card .card-body h5 a {
   color: #0d1b2a;
 }
+.blog-card .card-body h5 a:hover {
+  color: #0d6efd;
+}
 </style>
+@endpush

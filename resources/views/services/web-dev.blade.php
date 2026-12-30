@@ -1,25 +1,25 @@
 {{-- resources/views/services/web-dev.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Web Development Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT provides professional web development services including custom websites, e-commerce, CMS, API integration, and SEO-friendly solutions using Laravel, PHP, and React.')
-@section('meta_keywords', 'Web Development Services, Custom Website Development, Laravel Web Development, PHP Development, React Development, E-commerce Websites, CMS Development, SEO-Friendly Websites, Future Digital IT')
+@section('title', 'Web Development Services - Open World IT')
+@section('meta_description', 'Open World IT provides professional web development services including custom websites, e-commerce, CMS, API integration, and SEO-friendly solutions using Laravel, PHP, and React.')
+@section('meta_keywords', 'Web Development Services, Custom Website Development, Laravel Web Development, PHP Development, React Development, E-commerce Websites, CMS Development, SEO-Friendly Websites, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/web-development" />
+<link rel="canonical" href="https://openworldit.com/services/web-development" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Web Development Services - Future Digital IT" />
-<meta property="og:description" content="Build modern, scalable, and SEO-friendly websites with Future Digital IT — custom development, CMS, e-commerce, and API integrations." />
+<meta property="og:title" content="Web Development Services - Open World IT" />
+<meta property="og:description" content="Build modern, scalable, and SEO-friendly websites with Open World IT — custom development, CMS, e-commerce, and API integrations." />
 <meta property="og:image" content="{{ asset('images/services/webdev.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/web-development" />
+<meta property="og:url" content="https://openworldit.com/services/web-development" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Web Development Services - Future Digital IT" />
-<meta name="twitter:description" content="Future Digital IT offers professional web development services — Laravel, PHP, React, e-commerce, CMS, and SEO-friendly websites." />
+<meta name="twitter:title" content="Web Development Services - Open World IT" />
+<meta name="twitter:description" content="Open World IT offers professional web development services — Laravel, PHP, React, e-commerce, CMS, and SEO-friendly websites." />
 <meta name="twitter:image" content="{{ asset('images/services/webdev.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "Web Development Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides web development services including custom websites, e-commerce, CMS solutions, API integration, and SEO-friendly web apps using Laravel, PHP, and React.",
+  "description": "Open World IT provides web development services including custom websites, e-commerce, CMS solutions, API integration, and SEO-friendly web apps using Laravel, PHP, and React.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/web-development",
+    "url": "https://openworldit.com/services/web-development",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {

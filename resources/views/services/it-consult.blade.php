@@ -1,24 +1,24 @@
 @extends('layouts.app')
 
-@section('title', 'IT Consulting Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT offers expert IT consulting services, including IT strategy, enterprise architecture, cloud & DevOps, cybersecurity, and process automation. We help businesses scale and innovate with technology.')
-@section('meta_keywords', 'IT Consulting, Technology Roadmap, Enterprise Architecture, Cloud Consulting, DevOps, Cybersecurity, IT Strategy, Process Automation, IT Solutions, Digital Transformation, Future Digital IT')
+@section('title', 'IT Consulting Services - Open World IT')
+@section('meta_description', 'Open World IT offers expert IT consulting services, including IT strategy, enterprise architecture, cloud & DevOps, cybersecurity, and process automation. We help businesses scale and innovate with technology.')
+@section('meta_keywords', 'IT Consulting, Technology Roadmap, Enterprise Architecture, Cloud Consulting, DevOps, Cybersecurity, IT Strategy, Process Automation, IT Solutions, Digital Transformation, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/it-consult" />
+<link rel="canonical" href="https://openworldit.com/services/it-consult" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="IT Consulting Services - Future Digital IT" />
-<meta property="og:description" content="Future Digital IT provides IT consulting services including strategy, enterprise architecture, cloud, DevOps, cybersecurity, and process automation for scalable growth." />
+<meta property="og:title" content="IT Consulting Services - Open World IT" />
+<meta property="og:description" content="Open World IT provides IT consulting services including strategy, enterprise architecture, cloud, DevOps, cybersecurity, and process automation for scalable growth." />
 <meta property="og:image" content="{{ asset('images/services/consult.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/it-consult" />
+<meta property="og:url" content="https://openworldit.com/services/it-consult" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="IT Consulting Services - Future Digital IT" />
-<meta name="twitter:description" content="Get professional IT consulting services with Future Digital IT. From IT strategy to cloud, DevOps, and cybersecurity — we help businesses innovate and grow." />
+<meta name="twitter:title" content="IT Consulting Services - Open World IT" />
+<meta name="twitter:description" content="Get professional IT consulting services with Open World IT. From IT strategy to cloud, DevOps, and cybersecurity — we help businesses innovate and grow." />
 <meta name="twitter:image" content="{{ asset('images/services/consult.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -29,15 +29,15 @@
   "serviceType": "IT Consulting Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides IT consulting services including strategy, enterprise architecture, cloud, DevOps, cybersecurity, and process automation.",
+  "description": "Open World IT provides IT consulting services including strategy, enterprise architecture, cloud, DevOps, cybersecurity, and process automation.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/it-consult",
+    "url": "https://openworldit.com/services/it-consult",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {
@@ -67,7 +67,7 @@
       <div class="col-lg-6">
         <h1 class="display-5 fw-bold text-gradient">IT Consulting Services</h1>
         <p class="lead text-muted mt-3">
-          At <b>Future Digital IT</b>, our IT consulting services are designed to help businesses 
+          At <b>Open World IT</b>, our IT consulting services are designed to help businesses 
           adapt, grow, and succeed in today’s fast-changing digital world. Whether you are a 
           startup looking to build a strong technical foundation or an enterprise aiming for 
           large-scale digital transformation, we provide strategies tailored to your unique needs.

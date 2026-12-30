@@ -26,7 +26,7 @@ class AppointmentNotification extends Mailable
      */
     public function build()
     {
-        return $this->subject('New Appointment Scheduled — Future Digital IT')
+        return $this->subject('New Appointment Scheduled — Open World IT')
                     ->markdown('emails.appointment.notification')
                     ->with(['appointment' => $this->appointment]);
     }

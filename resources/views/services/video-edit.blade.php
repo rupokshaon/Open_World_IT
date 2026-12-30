@@ -1,25 +1,25 @@
 {{-- resources/views/services/video-edit.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Video Editing Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT provides professional video editing services including corporate videos, social media reels, YouTube editing, motion graphics, and event highlight films to make your content engaging and impactful.')
-@section('meta_keywords', 'Video Editing Services, Professional Video Editing, Corporate Video Editing, Social Media Reels, YouTube Editing, Motion Graphics, Event Video Editing, Future Digital IT')
+@section('title', 'Video Editing Services - Open World IT')
+@section('meta_description', 'Open World IT provides professional video editing services including corporate videos, social media reels, YouTube editing, motion graphics, and event highlight films to make your content engaging and impactful.')
+@section('meta_keywords', 'Video Editing Services, Professional Video Editing, Corporate Video Editing, Social Media Reels, YouTube Editing, Motion Graphics, Event Video Editing, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/video-edit" />
+<link rel="canonical" href="https://openworldit.com/services/video-edit" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Video Editing Services - Future Digital IT" />
-<meta property="og:description" content="Get professional video editing services with Future Digital IT — corporate promos, YouTube content, social media reels, and motion graphics." />
+<meta property="og:title" content="Video Editing Services - Open World IT" />
+<meta property="og:description" content="Get professional video editing services with Open World IT — corporate promos, YouTube content, social media reels, and motion graphics." />
 <meta property="og:image" content="{{ asset('images/services/video.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/video-edit" />
+<meta property="og:url" content="https://openworldit.com/services/video-edit" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Video Editing Services - Future Digital IT" />
-<meta name="twitter:description" content="Future Digital IT offers expert video editing services — from corporate videos to social media reels & YouTube editing." />
+<meta name="twitter:title" content="Video Editing Services - Open World IT" />
+<meta name="twitter:description" content="Open World IT offers expert video editing services — from corporate videos to social media reels & YouTube editing." />
 <meta name="twitter:image" content="{{ asset('images/services/video.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "Video Editing Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT delivers professional video editing services — corporate promos, social media reels, YouTube editing, motion graphics, and event highlight films.",
+  "description": "Open World IT delivers professional video editing services — corporate promos, social media reels, YouTube editing, motion graphics, and event highlight films.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/video-edit",
+    "url": "https://openworldit.com/services/video-edit",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {

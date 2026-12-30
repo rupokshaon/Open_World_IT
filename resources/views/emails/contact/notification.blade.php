@@ -12,5 +12,5 @@
 {{ $contact->message }}
 
 Thanks,<br>
-❤️Future Digital IT❤️
+❤️Open World IT❤️
 @endcomponent

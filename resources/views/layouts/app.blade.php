@@ -5,13 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <!-- 🔹 Title & Description -->
-  <title>@yield('title', 'Future Digital IT - Full-Stack Development, SEO, Video Editing & Logo Design')</title>
-  <meta name="description" content="Future Digital IT provides professional Full-Stack Web Development, SEO, Video Editing, Logo Design, and AI-powered solutions to help your business grow online." />
-  <meta name="keywords" content="Future Digital IT, Web Development, Full-Stack, SEO, Digital Marketing, Video Editing, Logo Design, Software Development, AI Solutions, Laravel, PHP, React, Branding" />
-  <meta name="author" content="Future Digital IT" />
+  @php
+    // Page-specific head tags (canonical, Open Graph, Twitter, JSON-LD) pushed by each view.
+    // Layout defaults below are only printed when the page did not supply its own,
+    // so a page never ends up with two canonicals or the homepage's share preview.
+    $pageHead = $__env->yieldPushContent('head');
+  @endphp
+  <title>@yield('title', 'Open World IT - Full-Stack Development, SEO, Video Editing & Logo Design')</title>
+  @unless(str_contains($pageHead, 'name="description"'))
+  <meta name="description" content="@yield('meta_description', 'Open World IT provides professional Full-Stack Web Development, SEO, Video Editing, Logo Design, and AI-powered solutions to help your business grow online.')" />
+  @endunless
+  @unless(str_contains($pageHead, 'name="keywords"'))
+  <meta name="keywords" content="@yield('meta_keywords', 'Open World IT, Web Development, Full-Stack, SEO, Digital Marketing, Video Editing, Logo Design, Software Development, AI Solutions, Laravel, PHP, React, Branding')" />
+  @endunless
+  <meta name="author" content="Open World IT" />
 
   <!-- 🔹 Canonical URL -->
-  <link rel="canonical" href="https://futuredigitalit.com/" />
+  @unless(str_contains($pageHead, 'rel="canonical"'))
+  <link rel="canonical" href="{{ url()->current() }}" />
+  @endunless
 
   <!-- 🔹 Language Targeting -->
   <meta http-equiv="Content-Language" content="en" />
@@ -25,18 +37,23 @@
   <meta name="theme-color" content="#193370" />
   <meta name="format-detection" content="telephone=no" />
 
+  <meta property="og:site_name" content="Open World IT" />
+  @unless(str_contains($pageHead, 'og:title'))
   <!-- 🔹 Open Graph (Facebook, LinkedIn) -->
-  <meta property="og:title" content="Future Digital IT - Full-Stack Development, SEO, Video Editing & Logo Design" />
+  <meta property="og:title" content="Open World IT - Full-Stack Development, SEO, Video Editing & Logo Design" />
   <meta property="og:description" content="We provide Full-Stack Development, SEO, Video Editing, Logo Design & AI-powered solutions to grow your business online." />
   <meta property="og:image" content="{{ asset('images/logo.png') }}" />
-  <meta property="og:url" content="https://futuredigitalit.com" />
+  <meta property="og:url" content="{{ url()->current() }}" />
   <meta property="og:type" content="website" />
+  @endunless
 
+  @unless(str_contains($pageHead, 'twitter:title'))
   <!-- 🔹 Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Future Digital IT" />
+  <meta name="twitter:title" content="Open World IT" />
   <meta name="twitter:description" content="Full-Stack Development • SEO • Video Editing • Logo Design • AI Solutions" />
   <meta name="twitter:image" content="{{ asset('images/logo.png') }}" />
+  @endunless
 
   <!-- 🔹 Favicon -->
   <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}" />
@@ -62,9 +79,9 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png",
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png",
     "sameAs": [
       "https://facebook.com/futuresdigitalit",
       "https://linkedin.com/in/futuredigitalit",
@@ -85,15 +102,11 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "url": "https://futuredigitalit.com/",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://futuredigitalit.com/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+    "name": "Open World IT",
+    "url": "https://openworldit.com/"
   }
   </script>
-  @stack('head')
+  {!! $pageHead !!}
 
 
 <style>
@@ -167,7 +180,7 @@ src="https://www.facebook.com/tr?id=697703423374628&ev=PageView&noscript=1"
     <div class="container-fluid d-flex justify-content-between">
         <div class="top-left">
             <i class="fa-solid fa-phone"></i> +91 9501637239 &nbsp; | &nbsp; 
-            <i class="fa-solid fa-envelope"></i> info@futuredigitalit.com
+            <i class="fa-solid fa-envelope"></i> info@openworldit.com
         </div>
         <div>
             <a href="https://www.facebook.com/futuresdigitalit" class="text-white me-2" target="_blank">
@@ -229,9 +242,10 @@ src="https://www.facebook.com/tr?id=697703423374628&ev=PageView&noscript=1"
 <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top" style="top:28px;">
   <div class="container-fluid">
 
-    <!-- Logo -->
-    <a class="navbar-brand d-flex align-items-center" href="{{ url('/') }}">
-      <img src="{{ asset('images/logo.png') }}" alt="Future Digital IT">
+    <!-- Logo (temporary text logo — swap for an <img> when the logo image is ready) -->
+    <a class="navbar-brand brand-text-logo d-flex align-items-center" href="{{ url('/') }}" aria-label="Open World IT - Home">
+      <i class="fa-solid fa-earth-asia brand-globe" aria-hidden="true"></i>
+      <span class="brand-name"><span class="brand-accent">OPEN</span> WORLD IT</span>
     </a>
 
     <!-- Custom Toggler -->
@@ -288,6 +302,33 @@ src="https://www.facebook.com/tr?id=697703423374628&ev=PageView&noscript=1"
   width: 100%;
 }
 .navbar-brand img { max-height: 45px; transition: all 0.3s ease-in-out; }
+
+/* ===== Text Logo ===== */
+.brand-text-logo {
+  gap: 10px;
+  text-decoration: none;
+  padding-left: 6px;
+}
+.brand-text-logo .brand-globe {
+  font-size: 32px;
+  background: linear-gradient(135deg, #0d6efd, #00c6ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #0d6efd;
+  transition: transform 0.6s ease;
+}
+.brand-text-logo:hover .brand-globe { transform: rotate(360deg); }
+.brand-text-logo .brand-name {
+  font-family: 'Montserrat', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 24px;
+  letter-spacing: 1.5px;
+  color: #193370;
+  line-height: 1;
+  white-space: nowrap;
+}
+.brand-text-logo .brand-accent { color: #0d6efd; }
 .navbar-nav .nav-link {
   font-weight: 500;
   color: #333;
@@ -380,6 +421,8 @@ src="https://www.facebook.com/tr?id=697703423374628&ev=PageView&noscript=1"
 @media (max-width: 768px) {
   .navbar { height: auto; padding: 6px 0; top: 40px; }
   .navbar-brand img { max-height: 30px; }
+  .brand-text-logo .brand-globe { font-size: 24px; }
+  .brand-text-logo .brand-name { font-size: 18px; letter-spacing: 1px; }
   .services-menu { backdrop-filter: none; background:#fff; }
 }
 </style>
@@ -709,11 +752,11 @@ setTimeout(function(){
       
       <div class="col-md-4 mb-4">
        <div class="text-logo">
-       <span> FUTURE</span> DIGITAL IT
+       <span>OPEN</span> WORLD IT
        </div>
        <br>
         <p class="footer-desc">
-          <b>Future Digital IT</b> has been delivering complete IT solutions since 2018. 
+          <b>Open World IT</b> has been delivering complete IT solutions since 2018. 
           We specialize in Consulting, Full-Stack Development, Backend & Web Development, 
           Web Design, WordPress, SEO, Digital Marketing, Video Editing, Logo Design, 
           Software Development, and AI-powered solutions.
@@ -737,7 +780,7 @@ setTimeout(function(){
         <ul class="list-unstyled">
           <li><p><b>Address:</b> Office No-22, 2nd Floor, Near Grain Market, Machhiwara, Punjab, 141115</p></li>
           <li><b>Call:</b> +91 9501637239</li>
-          <li><b>Mail:</b> info@futuredigitalit.com</li>
+          <li><b>Mail:</b> info@openworldit.com</li>
         </ul>
       </div>
 
@@ -745,7 +788,7 @@ setTimeout(function(){
 
     <!-- Bottom Bar -->
     <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-3">
-      <small>© {{ date('Y') }} Future Digital IT. All rights reserved.</small>
+      <small>© {{ date('Y') }} Open World IT. All rights reserved.</small>
       <a href="{{ url('/privacy') }}">Privacy Policy</a>
     </div>
   </div>

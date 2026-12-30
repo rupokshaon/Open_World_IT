@@ -15,6 +15,12 @@ class BlogController extends Controller
     public function show($slug)
     {
         $blog = Blog::where('slug', $slug)->firstOrFail();
-        return view('blogs.show', compact('blog')); // create resources/views/blogs/show.blade.php
+
+        $recentBlogs = Blog::where('id', '!=', $blog->id)
+            ->latest()
+            ->take(3)
+            ->get();
+
+        return view('blogs.show', compact('blog', 'recentBlogs'));
     }
 }

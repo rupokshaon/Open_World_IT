@@ -1,25 +1,25 @@
 {{-- resources/views/services/web-design.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Web Design Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT provides professional web design services including UI/UX design, responsive layouts, wireframes, prototypes, and creative brand-focused designs using Figma, Adobe XD, and Photoshop.')
-@section('meta_keywords', 'Web Design Services, Professional Web Design, UI/UX Design, Responsive Website Design, Creative Web Design, Figma, Adobe XD, Photoshop, Illustrator, Future Digital IT')
+@section('title', 'Web Design Services - Open World IT')
+@section('meta_description', 'Open World IT provides professional web design services including UI/UX design, responsive layouts, wireframes, prototypes, and creative brand-focused designs using Figma, Adobe XD, and Photoshop.')
+@section('meta_keywords', 'Web Design Services, Professional Web Design, UI/UX Design, Responsive Website Design, Creative Web Design, Figma, Adobe XD, Photoshop, Illustrator, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/web-design" />
+<link rel="canonical" href="https://openworldit.com/services/web-design" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Web Design Services - Future Digital IT" />
-<meta property="og:description" content="Get professional web design services with Future Digital IT — modern UI/UX, responsive design, wireframes, prototypes, and creative brand-focused solutions." />
+<meta property="og:title" content="Web Design Services - Open World IT" />
+<meta property="og:description" content="Get professional web design services with Open World IT — modern UI/UX, responsive design, wireframes, prototypes, and creative brand-focused solutions." />
 <meta property="og:image" content="{{ asset('images/services/webdesign.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/web-design" />
+<meta property="og:url" content="https://openworldit.com/services/web-design" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Web Design Services - Future Digital IT" />
-<meta name="twitter:description" content="Future Digital IT offers web design services — stunning UI/UX, responsive design, and creative brand-focused layouts." />
+<meta name="twitter:title" content="Web Design Services - Open World IT" />
+<meta name="twitter:description" content="Open World IT offers web design services — stunning UI/UX, responsive design, and creative brand-focused layouts." />
 <meta name="twitter:image" content="{{ asset('images/services/webdesign.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "Web Design Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides web design services including UI/UX design, responsive layouts, wireframes, prototypes, and creative branding solutions.",
+  "description": "Open World IT provides web design services including UI/UX design, responsive layouts, wireframes, prototypes, and creative branding solutions.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/web-design",
+    "url": "https://openworldit.com/services/web-design",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {

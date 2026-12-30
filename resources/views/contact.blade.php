@@ -1,22 +1,22 @@
 @extends('layouts.app')
-@section('title', 'Contact Us - Future Digital IT')
-@section('meta_description', 'Get in touch with Future Digital IT for full-stack development, SEO, digital marketing, video editing, and logo design services. Call us or drop a message today!')
-@section('meta_keywords', 'Contact Future Digital IT, Get in Touch, IT Services Support, Web Development Contact, SEO Agency Contact, Digital Marketing Help, Video Editing Service Contact, Logo Design Inquiry')
+@section('title', 'Contact Us - Open World IT')
+@section('meta_description', 'Get in touch with Open World IT for full-stack development, SEO, digital marketing, video editing, and logo design services. Call us or drop a message today!')
+@section('meta_keywords', 'Contact Open World IT, Get in Touch, IT Services Support, Web Development Contact, SEO Agency Contact, Digital Marketing Help, Video Editing Service Contact, Logo Design Inquiry')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/contact" />
+<link rel="canonical" href="https://openworldit.com/contact" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Contact Future Digital IT" />
-<meta property="og:description" content="Reach out to Future Digital IT for IT consulting, web development, SEO, and creative services. We're here to help your business grow." />
+<meta property="og:title" content="Contact Open World IT" />
+<meta property="og:description" content="Reach out to Open World IT for IT consulting, web development, SEO, and creative services. We're here to help your business grow." />
 <meta property="og:image" content="{{ asset('images/logo.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/contact" />
+<meta property="og:url" content="https://openworldit.com/contact" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Contact Future Digital IT" />
+<meta name="twitter:title" content="Contact Open World IT" />
 <meta name="twitter:description" content="Let’s talk about your project. Get in touch with our experts today." />
 <meta name="twitter:image" content="{{ asset('images/logo.png') }}" />
 
@@ -25,12 +25,12 @@
 {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "url": "https://futuredigitalit.com/contact",
+  "url": "https://openworldit.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png",
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png",
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+91-9501637239",
@@ -52,7 +52,7 @@
 <!-- 🔹 Contact Logo Header-->
 <div class="contact-header d-flex align-items-center justify-content-center">
   <div class="text-logo">
-    <span> FUTURE</span> DIGITAL IT
+    <span>OPEN</span> WORLD IT
   </div>
 </div>
 
@@ -128,7 +128,7 @@
             <div class="icon-circle me-3"><i class="fas fa-envelope"></i></div>
             <div>
               <h6 class="mb-1">Email</h6>
-              <p class="mb-0">info@futuredigitalit.com</p>
+              <p class="mb-0">info@openworldit.com</p>
             </div>
           </div>
 
@@ -169,7 +169,7 @@
 
 @endsection
 
-<!-- 🔹 Page Specific CSS -->
+@push('head')
 <style>
 /* Contact Header below navbar */
 .contact-header {
@@ -297,11 +297,13 @@
   border-radius: 8px;
 }
 </style>
+@endpush
 
+@push('scripts')
 <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
 
 
-<!-- For Header -->
+
 <script>
 document.addEventListener("scroll", function() {
   const header = document.querySelector(".contact-header");
@@ -313,7 +315,7 @@ document.addEventListener("scroll", function() {
 });
 </script>
 
-<!-- Countries & Codes Validation) -->
+
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   const countries = {
@@ -397,4 +399,4 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
-
+@endpush

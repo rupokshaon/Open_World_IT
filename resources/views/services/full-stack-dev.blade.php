@@ -1,25 +1,25 @@
 {{-- resources/views/services/full-stack-dev.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Full-Stack Development Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT provides professional full-stack development services using Laravel, PHP, React, Vue, and MySQL. We deliver scalable, secure, and modern web applications tailored to your business needs.')
-@section('meta_keywords', 'Full-Stack Development, Laravel, PHP, React, Vue.js, MySQL, API Integration, Web Application Development, Custom Software, Backend Development, Frontend Development, Future Digital IT')
+@section('title', 'Full-Stack Development Services - Open World IT')
+@section('meta_description', 'Open World IT provides professional full-stack development services using Laravel, PHP, React, Vue, and MySQL. We deliver scalable, secure, and modern web applications tailored to your business needs.')
+@section('meta_keywords', 'Full-Stack Development, Laravel, PHP, React, Vue.js, MySQL, API Integration, Web Application Development, Custom Software, Backend Development, Frontend Development, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/full-stack-dev" />
+<link rel="canonical" href="https://openworldit.com/services/full-stack-dev" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Full-Stack Development Services - Future Digital IT" />
-<meta property="og:description" content="Get end-to-end full-stack development services with Laravel, PHP, React, Vue, and MySQL. Build secure, scalable, and modern web applications with Future Digital IT." />
+<meta property="og:title" content="Full-Stack Development Services - Open World IT" />
+<meta property="og:description" content="Get end-to-end full-stack development services with Laravel, PHP, React, Vue, and MySQL. Build secure, scalable, and modern web applications with Open World IT." />
 <meta property="og:image" content="{{ asset('images/services/fullstack.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/full-stack-dev" />
+<meta property="og:url" content="https://openworldit.com/services/full-stack-dev" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Full-Stack Development Services - Future Digital IT" />
-<meta name="twitter:description" content="Future Digital IT offers expert full-stack development with Laravel, PHP, React, Vue, and MySQL. Secure and scalable applications for your business growth." />
+<meta name="twitter:title" content="Full-Stack Development Services - Open World IT" />
+<meta name="twitter:description" content="Open World IT offers expert full-stack development with Laravel, PHP, React, Vue, and MySQL. Secure and scalable applications for your business growth." />
 <meta name="twitter:image" content="{{ asset('images/services/fullstack.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "Full-Stack Development Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides full-stack web development services with Laravel, PHP, React, Vue.js, and MySQL, ensuring secure and scalable web applications.",
+  "description": "Open World IT provides full-stack web development services with Laravel, PHP, React, Vue.js, and MySQL, ensuring secure and scalable web applications.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/full-stack-dev",
+    "url": "https://openworldit.com/services/full-stack-dev",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {

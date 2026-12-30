@@ -1,25 +1,25 @@
 {{-- resources/views/services/worepress.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'WordPress Development Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT offers expert WordPress development services including custom themes, plugin development, WooCommerce stores, SEO optimization, and website maintenance.')
-@section('meta_keywords', 'WordPress Development Services, Custom WordPress Themes, WordPress Plugin Development, WooCommerce Development, WordPress Website Maintenance, SEO-Friendly WordPress Websites, Future Digital IT')
+@section('title', 'WordPress Development Services - Open World IT')
+@section('meta_description', 'Open World IT offers expert WordPress development services including custom themes, plugin development, WooCommerce stores, SEO optimization, and website maintenance.')
+@section('meta_keywords', 'WordPress Development Services, Custom WordPress Themes, WordPress Plugin Development, WooCommerce Development, WordPress Website Maintenance, SEO-Friendly WordPress Websites, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/wordpress" />
+<link rel="canonical" href="https://openworldit.com/services/wordpress" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="WordPress Development Services - Future Digital IT" />
+<meta property="og:title" content="WordPress Development Services - Open World IT" />
 <meta property="og:description" content="Get professional WordPress development services — custom themes, plugins, WooCommerce, SEO-friendly websites, and ongoing support." />
 <meta property="og:image" content="{{ asset('images/services/wordpress.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/wordpress" />
+<meta property="og:url" content="https://openworldit.com/services/wordpress" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="WordPress Development Services - Future Digital IT" />
-<meta name="twitter:description" content="Future Digital IT delivers WordPress development services — custom themes, plugins, WooCommerce, SEO-optimized websites, and more." />
+<meta name="twitter:title" content="WordPress Development Services - Open World IT" />
+<meta name="twitter:description" content="Open World IT delivers WordPress development services — custom themes, plugins, WooCommerce, SEO-optimized websites, and more." />
 <meta name="twitter:image" content="{{ asset('images/services/wordpress.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "WordPress Development Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides WordPress development services including custom theme design, plugin development, WooCommerce setup, SEO, and maintenance.",
+  "description": "Open World IT provides WordPress development services including custom theme design, plugin development, WooCommerce setup, SEO, and maintenance.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/wordpress",
+    "url": "https://openworldit.com/services/wordpress",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {
@@ -66,7 +66,7 @@
       <div class="col-lg-6">
         <h1 class="display-5 fw-bold text-gradient">WordPress Development Services</h1>
         <p class="lead text-muted mt-3">
-          At <b>Future Digital IT</b>, we specialize in creating <span class="highlight">custom WordPress solutions</span>  
+          At <b>Open World IT</b>, we specialize in creating <span class="highlight">custom WordPress solutions</span>  
           that empower businesses with flexibility, scalability, and performance.  
           Whether you need a blog, a corporate website, or a full-fledged e-commerce platform — we’ve got you covered.
         </p>

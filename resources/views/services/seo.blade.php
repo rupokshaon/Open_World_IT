@@ -1,25 +1,25 @@
 {{-- resources/views/services/seo.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'SEO Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT offers professional SEO services including on-page SEO, off-page SEO, technical SEO, and complete SEO audits to improve your Google rankings, boost traffic, and grow your business online.')
-@section('meta_keywords', 'SEO Services, On-Page SEO, Off-Page SEO, Technical SEO, SEO Audit, Professional SEO Company, Search Engine Optimization, Digital Marketing SEO, Website Ranking, Future Digital IT')
+@section('title', 'SEO Services - Open World IT')
+@section('meta_description', 'Open World IT offers professional SEO services including on-page SEO, off-page SEO, technical SEO, and complete SEO audits to improve your Google rankings, boost traffic, and grow your business online.')
+@section('meta_keywords', 'SEO Services, On-Page SEO, Off-Page SEO, Technical SEO, SEO Audit, Professional SEO Company, Search Engine Optimization, Digital Marketing SEO, Website Ranking, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/seo" />
+<link rel="canonical" href="https://openworldit.com/services/seo" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="SEO Services - Future Digital IT" />
-<meta property="og:description" content="Boost your search engine rankings with Future Digital IT. Our SEO services include on-page, off-page, and technical SEO to grow your online presence." />
+<meta property="og:title" content="SEO Services - Open World IT" />
+<meta property="og:description" content="Boost your search engine rankings with Open World IT. Our SEO services include on-page, off-page, and technical SEO to grow your online presence." />
 <meta property="og:image" content="{{ asset('images/services/seo.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/seo" />
+<meta property="og:url" content="https://openworldit.com/services/seo" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SEO Services - Future Digital IT" />
-<meta name="twitter:description" content="Get professional SEO services from Future Digital IT. On-page, off-page & technical SEO to improve rankings, traffic, and leads." />
+<meta name="twitter:title" content="SEO Services - Open World IT" />
+<meta name="twitter:description" content="Get professional SEO services from Open World IT. On-page, off-page & technical SEO to improve rankings, traffic, and leads." />
 <meta name="twitter:image" content="{{ asset('images/services/seo.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "SEO Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides complete SEO services: on-page SEO, off-page SEO, technical SEO, and SEO audits to improve Google rankings and business growth.",
+  "description": "Open World IT provides complete SEO services: on-page SEO, off-page SEO, technical SEO, and SEO audits to improve Google rankings and business growth.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/seo",
+    "url": "https://openworldit.com/services/seo",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {
@@ -64,7 +64,7 @@
       <div class="col-lg-6">
         <h1 class="display-5 fw-bold text-gradient">SEO Optimization Services</h1>
         <p class="lead text-muted">
-          At <b>Future Digital IT</b>, we help brands dominate search results by combining <b>data-driven SEO strategies</b> 
+          At <b>Open World IT</b>, we help brands dominate search results by combining <b>data-driven SEO strategies</b> 
           with technical expertise. From increasing <b>organic traffic</b> to boosting <b>conversion rates</b>, 
           our tailored SEO services ensure long-term growth and measurable ROI.
         </p>

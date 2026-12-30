@@ -1,24 +1,24 @@
 @extends('layouts.app')
 
-@section('title', 'Events - Future Digital IT | Tech Talks, Workshops & Digital Summits')
-@section('meta_description', 'Join Future Digital IT events including tech talks, workshops, and summits on web development, AI, SEO, digital marketing, and innovation. Stay updated with our latest events.')
-@section('meta_keywords', 'Future Digital IT Events, Tech Talks, Workshops, Digital Summits, Web Development, SEO, AI, Digital Marketing, IT Training, Future Digital IT Workshops')
+@section('title', 'Events - Open World IT | Tech Talks, Workshops & Digital Summits')
+@section('meta_description', 'Join Open World IT events including tech talks, workshops, and summits on web development, AI, SEO, digital marketing, and innovation. Stay updated with our latest events.')
+@section('meta_keywords', 'Open World IT Events, Tech Talks, Workshops, Digital Summits, Web Development, SEO, AI, Digital Marketing, IT Training, Open World IT Workshops')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/events" />
+<link rel="canonical" href="https://openworldit.com/events" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Events - Future Digital IT | Tech Talks & Workshops" />
-<meta property="og:description" content="Discover Future Digital IT events: tech talks, summits & training sessions on web development, AI, SEO, and digital marketing." />
+<meta property="og:title" content="Events - Open World IT | Tech Talks & Workshops" />
+<meta property="og:description" content="Discover Open World IT events: tech talks, summits & training sessions on web development, AI, SEO, and digital marketing." />
 <meta property="og:image" content="{{ asset('images/events/thailand event.jpg') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/events" />
+<meta property="og:url" content="https://openworldit.com/events" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Future Digital IT Events" />
-<meta name="twitter:description" content="Explore workshops, webinars & digital summits hosted by Future Digital IT." />
+<meta name="twitter:title" content="Open World IT Events" />
+<meta name="twitter:description" content="Explore workshops, webinars & digital summits hosted by Open World IT." />
 <meta name="twitter:image" content="{{ asset('images/events/thailand event.jpg') }}" />
 
 <!-- JSON-LD Event Schema -->
@@ -26,14 +26,14 @@
 {
   "@context": "https://schema.org",
   "@type": "Event",
-  "name": "Future Digital IT - Tech Events & Workshops",
+  "name": "Open World IT - Tech Events & Workshops",
   "startDate": "2025-11-15T09:00",
   "endDate": "2025-11-15T17:00",
   "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
   "eventStatus": "https://schema.org/EventScheduled",
   "location": {
     "@type": "Place",
-    "name": "Future Digital IT Virtual & In-Person Events",
+    "name": "Open World IT Virtual & In-Person Events",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Chandigarh University",
@@ -42,13 +42,13 @@
     }
   },
   "image": [
-    "https://futuredigitalit.com/images/events-cover.jpg"
+    "https://openworldit.com/images/events-cover.jpg"
   ],
-  "description": "Future Digital IT organizes tech talks, workshops, and summits on Full-Stack Development, SEO, Digital Marketing, and AI innovations.",
+  "description": "Open World IT organizes tech talks, workshops, and summits on Full-Stack Development, SEO, Digital Marketing, and AI innovations.",
   "organizer": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com"
+    "name": "Open World IT",
+    "url": "https://openworldit.com"
   }
 }
 </script>
@@ -75,7 +75,7 @@
         position: absolute; inset: 0; z-index: 0;">
     </div>
     <div class="container text-center position-relative" style="z-index: 2;">
-        <h1 class="display-5 fw-bold mb-3">🌍 Future Digital IT – Global Tech Event</h1>
+        <h1 class="display-5 fw-bold mb-3">🌍 Open World IT – Global Tech Event</h1>
         <h2 class="fw-bold mb-4 text-warning">"Innovating Tomorrow, Today"</h2>
         <p class="lead mb-5">Join us as we explore the future of technology, AI, and digital transformation.</p>
         <div class="d-flex flex-wrap justify-content-center align-items-center gap-3 mb-4">
@@ -124,7 +124,7 @@
           offering endless opportunities for networking and collaboration.
         </p>
         <p>
-          <b>Future Digital IT</b> is proud to be part of Techsauce Global Summit 2025, 
+          <b>Open World IT</b> is proud to be part of Techsauce Global Summit 2025, 
           showcasing our expertise in <b>AI-powered solutions</b>, <b>web & software development</b>, 
           and <b>digital transformation strategies</b>. We’re here to help you unlock 
           new possibilities for growth and success.
@@ -350,3 +350,4 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 
+@endsection

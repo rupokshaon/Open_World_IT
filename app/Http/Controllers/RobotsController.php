@@ -15,7 +15,7 @@ class RobotsController extends Controller
             "Disallow: /register",
             "Allow: /",
             "",
-            "Sitemap: https://futuredigitalit.com/sitemap.xml"
+            "Sitemap: https://openworldit.com/sitemap.xml"
         ];
 
         return response(implode("\n", $lines), 200)

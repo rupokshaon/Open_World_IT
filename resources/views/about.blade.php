@@ -1,28 +1,28 @@
 @extends('layouts.app')
 
-@section('title', 'About Us - Future Digital IT | Who We Are & What We Do')
+@section('title', 'About Us - Open World IT | Who We Are & What We Do')
 
 @push('head')
 <!-- Meta Description -->
-<meta name="description" content="Learn more about Future Digital IT — a team of experts in Full-Stack Development, SEO, Digital Marketing, AI, and Software Solutions. Discover our mission, values, and why businesses trust us." />
+<meta name="description" content="Learn more about Open World IT — a team of experts in Full-Stack Development, SEO, Digital Marketing, AI, and Software Solutions. Discover our mission, values, and why businesses trust us." />
 
 <!-- Meta Keywords -->
-<meta name="keywords" content="About Future Digital IT, Who We Are, Web Development Company, SEO Experts, AI Solutions, Digital Marketing Agency, Software Development, Our Mission" />
+<meta name="keywords" content="About Open World IT, Who We Are, Web Development Company, SEO Experts, AI Solutions, Digital Marketing Agency, Software Development, Our Mission" />
 
 <!-- Canonical URL -->
-<link rel="canonical" href="https://futuredigitalit.com/about" />
+<link rel="canonical" href="https://openworldit.com/about" />
 
 <!-- Open Graph (Facebook/LinkedIn) -->
-<meta property="og:title" content="About Us - Future Digital IT" />
-<meta property="og:description" content="We are Future Digital IT — delivering Full-Stack Development, SEO, Digital Marketing, and AI-powered solutions for global businesses." />
+<meta property="og:title" content="About Us - Open World IT" />
+<meta property="og:description" content="We are Open World IT — delivering Full-Stack Development, SEO, Digital Marketing, and AI-powered solutions for global businesses." />
 <meta property="og:image" content="{{ asset('images/logo.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/about" />
+<meta property="og:url" content="https://openworldit.com/about" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="About Us - Future Digital IT" />
-<meta name="twitter:description" content="Discover Future Digital IT’s journey, mission, and expertise in Web Development, SEO, AI & Digital Marketing." />
+<meta name="twitter:title" content="About Us - Open World IT" />
+<meta name="twitter:description" content="Discover Open World IT’s journey, mission, and expertise in Web Development, SEO, AI & Digital Marketing." />
 <meta name="twitter:image" content="{{ asset('images/logo.png') }}" />
 
 <!-- JSON-LD Schema (About Page) -->
@@ -32,17 +32,17 @@
   "@type": "AboutPage",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://futuredigitalit.com/about"
+    "@id": "https://openworldit.com/about"
   },
-  "headline": "About Us - Future Digital IT",
-  "description": "Future Digital IT specializes in Full-Stack Development, SEO, AI, and Digital Marketing. Learn more about our mission, vision, and expert team.",
-  "url": "https://futuredigitalit.com/about",
+  "headline": "About Us - Open World IT",
+  "description": "Open World IT specializes in Full-Stack Development, SEO, AI, and Digital Marketing. Learn more about our mission, vision, and expert team.",
+  "url": "https://openworldit.com/about",
   "publisher": {
     "@type": "Organization",
-    "name": "Future Digital IT",
+    "name": "Open World IT",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://futuredigitalit.com/images/logo.png"
+      "url": "https://openworldit.com/images/logo.png"
     }
   }
 }
@@ -67,7 +67,7 @@
     <div class="hero-glass-card mx-auto">
       <h1 class="display-3 fw-bold mb-3">
         We Are <br>
-        <span class="brand-gradient">Future Digital IT Innovations</span>
+        <span class="brand-gradient">Open World IT Innovations</span>
       </h1>
       <div class="hero-divider mx-auto mb-4"></div>
       <p class="lead mb-0 text-light opacity-90">
@@ -237,7 +237,7 @@
       <div class="col-md-6 order-1 order-md-2">
         <h2 class="fw-bold-who mb-4">Who We Are?</h2>
         <p class="text-muted lh-lg">
-          <b>Future Digital IT</b> is a professional IT solutions company that has been empowering businesses 
+          <b>Open World IT</b> is a professional IT solutions company that has been empowering businesses 
           since 2018. We specialize in delivering end-to-end digital services, ranging from Consulting, 
           Full-Stack, Backend & Web Development to AI-powered innovations.
         </p>
@@ -379,7 +379,7 @@ document.addEventListener("DOMContentLoaded", () => {
   <div class="container">
     <h2 class="fw-bold text-center mb-2">Meet Our Team</h2>
     <p class="text-muted text-center mb-5">
-      Future Digital IT is powered by a passionate and skilled team, 
+      Open World IT is powered by a passionate and skilled team, 
       dedicated to delivering innovation, creativity, and digital success.
     </p>
 
@@ -393,14 +393,14 @@ document.addEventListener("DOMContentLoaded", () => {
         <span class="role-badge">Founder & Full-Stack Developer</span>
         <h3 class="team-title">Md Shaon Sheikh</h3>
         <p class="text-secondary">
-          Md Shaon Sheikh is the Founder of <b>Future Digital IT</b>, a highly motivated 
+          Md Shaon Sheikh is the Founder of <b>Open World IT</b>, a highly motivated 
           full-stack developer with expertise in <b>Laravel, PHP, MySQL, JavaScript, and modern web frameworks</b>. 
           His vision is to empower businesses through scalable and innovative IT solutions. 
           With years of coding experience and a passion for technology, Shaon ensures every 
           project is delivered with precision and creativity.
         </p>
         <p class="text-secondary">
-          Driven by innovation, he has led Future Digital IT to become a trusted partner 
+          Driven by innovation, he has led Open World IT to become a trusted partner 
           for businesses seeking web solutions, IT consulting, and digital transformation. 
           His leadership focuses on building a strong team and helping clients achieve sustainable digital success.
         </p>
@@ -426,7 +426,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <h3 class="team-title">Badal Kumar Gain</h3>
         <p class="text-secondary">
           Badal Kumar Gain is a skilled <b>SEO and Digital Marketing Specialist</b> who drives 
-          online growth strategies for Future Digital IT. With expertise in <b>SEO, content 
+          online growth strategies for Open World IT. With expertise in <b>SEO, content 
           creation, and Canva-based design</b>, he ensures businesses achieve visibility 
           and strong brand identity in competitive markets.
         </p>
@@ -482,7 +482,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <span class="role-badge">Full-Stack Software Developer & Content Creator</span>
         <h3 class="team-title">Pema Dorji</h3>
         <p class="text-secondary">
-          Pema Dorji is a versatile <b>Full-Stack Software Developer</b> at Future Digital IT, known for his ability to bridge the gap between complex backend logic and engaging user interfaces. With a strong foundation in modern development practices, he specializes in building dynamic web applications.
+          Pema Dorji is a versatile <b>Full-Stack Software Developer</b> at Open World IT, known for his ability to bridge the gap between complex backend logic and engaging user interfaces. With a strong foundation in modern development practices, he specializes in building dynamic web applications.
         </p>
         <p class="text-secondary">
           Beyond coding, Pema is also a <b>Content Creator</b>, which allows him to approach digital solutions with a unique perspective on user engagement. His dual expertise ensures that our projects not only perform technically but also resonate with the target audience.
@@ -531,7 +531,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <span class="role-badge">Photo & Video Editor</span>
         <h3 class="team-title">Ava Moon</h3>
         <p class="text-secondary">
-          Ava Moon is a talented <b>Photo & Video Editor</b> who brings creativity and storytelling to Future Digital IT’s media projects. With expertise in <b>visual editing, video production, and content creation</b>, she ensures every project delivers professional-grade impact.
+          Ava Moon is a talented <b>Photo & Video Editor</b> who brings creativity and storytelling to Open World IT’s media projects. With expertise in <b>visual editing, video production, and content creation</b>, she ensures every project delivers professional-grade impact.
         </p>
         <p class="text-secondary">
           Her editing skills help brands connect with their audience through engaging visual content that inspires and communicates effectively. She focuses on precision and emotional resonance in every frame.
@@ -646,7 +646,7 @@ document.addEventListener("DOMContentLoaded", () => {
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
         ">
-          Future Digital IT?
+          Open World IT?
         </span>
       </h2>
     </div>
@@ -820,7 +820,7 @@ document.addEventListener("DOMContentLoaded", () => {
       Let’s Build Your Digital Future Together
     </h2>
     <p class="mb-4 lead">
-      Partner with <b>Future Digital IT</b> for <span class="text-glow">innovative</span>,  
+      Partner with <b>Open World IT</b> for <span class="text-glow">innovative</span>,  
       <span class="text-glow">reliable</span>, and <span class="text-glow">growth-driven</span> solutions.  
       From startups to enterprises — we craft technology that fuels success.
     </p>

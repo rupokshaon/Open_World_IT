@@ -1,25 +1,25 @@
 {{-- resources/views/services/logo-design.blade.php --}}
 @extends('layouts.app')
 
-@section('title', 'Logo Design Services - Future Digital IT')
-@section('meta_description', 'Future Digital IT provides professional logo design services to create unique, memorable, and brand-focused logos. From brand identity kits to vector files, we design logos that make your business stand out.')
-@section('meta_keywords', 'Logo Design, Creative Logo, Brand Identity, Business Logo, Professional Logo Design, Custom Logo, Vector Logo, Graphic Design, Branding Services, Future Digital IT')
+@section('title', 'Logo Design Services - Open World IT')
+@section('meta_description', 'Open World IT provides professional logo design services to create unique, memorable, and brand-focused logos. From brand identity kits to vector files, we design logos that make your business stand out.')
+@section('meta_keywords', 'Logo Design, Creative Logo, Brand Identity, Business Logo, Professional Logo Design, Custom Logo, Vector Logo, Graphic Design, Branding Services, Open World IT')
 
 @push('head')
 <!-- Canonical -->
-<link rel="canonical" href="https://futuredigitalit.com/services/logo-design" />
+<link rel="canonical" href="https://openworldit.com/services/logo-design" />
 
 <!-- Open Graph -->
-<meta property="og:title" content="Logo Design Services - Future Digital IT" />
-<meta property="og:description" content="Future Digital IT delivers creative and professional logo design services. Unique, memorable, and brand-focused logos with complete brand identity kits." />
+<meta property="og:title" content="Logo Design Services - Open World IT" />
+<meta property="og:description" content="Open World IT delivers creative and professional logo design services. Unique, memorable, and brand-focused logos with complete brand identity kits." />
 <meta property="og:image" content="{{ asset('images/services/logo.png') }}" />
-<meta property="og:url" content="https://futuredigitalit.com/services/logo-design" />
+<meta property="og:url" content="https://openworldit.com/services/logo-design" />
 <meta property="og:type" content="website" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Logo Design Services - Future Digital IT" />
-<meta name="twitter:description" content="Get professional logo design services with Future Digital IT. We craft unique and creative brand identities that stand out in the digital world." />
+<meta name="twitter:title" content="Logo Design Services - Open World IT" />
+<meta name="twitter:description" content="Get professional logo design services with Open World IT. We craft unique and creative brand identities that stand out in the digital world." />
 <meta name="twitter:image" content="{{ asset('images/services/logo.png') }}" />
 
 <!-- JSON-LD Schema for Service -->
@@ -30,15 +30,15 @@
   "serviceType": "Logo Design Services",
   "provider": {
     "@type": "Organization",
-    "name": "Future Digital IT",
-    "url": "https://futuredigitalit.com",
-    "logo": "https://futuredigitalit.com/images/logo.png"
+    "name": "Open World IT",
+    "url": "https://openworldit.com",
+    "logo": "https://openworldit.com/images/logo.png"
   },
-  "description": "Future Digital IT provides professional logo design services to build brand identity with unique and memorable designs.",
+  "description": "Open World IT provides professional logo design services to build brand identity with unique and memorable designs.",
   "areaServed": "Worldwide",
   "offers": {
     "@type": "Offer",
-    "url": "https://futuredigitalit.com/services/logo-design",
+    "url": "https://openworldit.com/services/logo-design",
     "priceCurrency": "USD",
     "price": "Custom",
     "eligibleRegion": {
